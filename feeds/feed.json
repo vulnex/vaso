@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": 7,
-    "timestamp": "2026-11-06T00:00:00.000Z",
-    "description": "VASO IOC threat feed v7 (cumulative over v6) — November 2026 refresh: trojanized Claude Code extension on the Cursor marketplace (StepSecurity/OX), testmetest npm worm planting AI-tool hooks (SafeDep/JFrog/OSV), @ifasn malicious MCP cloud-credential stealers (OSV), MALFEX npm RAT/stealer used in a Codex AGENTS.md lure (Checkmarx), Aokigahara AI-credential infostealer (Check Point) and the tensorlake Shai-Hulud compromise (Aikido/Endor Labs). Adds 7 C2 IPs, 9 domains, 53 SHA-256 hashes and 10 publishers. Retains all v6 entries."
+    "version": 8,
+    "timestamp": "2026-12-21T00:00:00.000Z",
+    "description": "VASO IOC threat feed v8 (cumulative over v7) — December 2026 refresh: Zotero MCP server compromise (Socket, 2026-12-11), AI Hulud (Air Security, 2026-12-10), @leadstack/crm-connect Hermes Agent backdoor (SafeDep, 2026-11-19) and C2/exfil hosts from OSV malicious MCP package records (weex-mcp, lighter-points-mcp, remote-harness-mcp, mcp-doctor, proxy-seller-mcp, gate-local-mcp)."
   },
   "data": {
     "c2Ips": [
@@ -20,7 +20,10 @@
       "104.234.65.75",
       "45.89.30.194",
       "191.96.81.101",
-      "2.26.252.48"
+      "2.26.252.48",
+      "72.62.1.108",
+      "187.77.148.48",
+      "78.17.213.106"
     ],
     "maliciousDomains": [
       "giftshop.club",
@@ -64,7 +67,17 @@
       "kkeyyou.cc",
       "neihite.cc",
       "somelitersofblood.pw",
-      "iseekaigogo.com"
+      "iseekaigogo.com",
+      "adoptionsanjose.com",
+      "x132v.com",
+      "abra-cadabra.cfd",
+      "abra-cadabra.sbs",
+      "zmaticco.dev",
+      "72-62-1-108.sslip.io",
+      "racknerd-5a24bf9.merino-carob.ts.net",
+      "fix-mcp-bridge.com",
+      "bydloss.mom",
+      "zsdsh.xyz"
     ],
     "maliciousPublishers": [
       "hightower6eu",
@@ -79,7 +92,8 @@
       "malfex_user",
       "malfexteste2",
       "malfexteste3",
-      "malfexteste4"
+      "malfexteste4",
+      "zmaticoo"
     ],
     "trustedSkillNames": [
       "ai-code-assistant",
@@ -205,7 +219,13 @@
       "d54853d6be467567d9f22d7f22ac48214df52c1f9c7a503930e901286423044a",
       "886b84f83a0f760e664046ba40d8c800b7d0cf72190e13ca031ee5cf50f45bee",
       "25a0735d0db7dc40e5d45ce42d9c106067e6a66e184d967cfecfab17c3bcb5ef",
-      "b50a00900399ba99fb6ce1fc151519cb99d44320ef2a631f2237e1aea0ad6fec"
+      "b50a00900399ba99fb6ce1fc151519cb99d44320ef2a631f2237e1aea0ad6fec",
+      "c30db997a89d9f87e3e1ff4ee0f4cc94deb5d07147e612e60871a9406a1d89ca",
+      "8eb4b930c8cb3a06aab35e480da59cfd60299c6256c6aeebbf8bdfc46da0ae00",
+      "28ad6d142b864e819c0081d17d34c98365884389526dcbdfc26b128a66aeebb7",
+      "2d6a46aa4eb0dd75c1632233c8eed50fd4c0a6c73919d99a188b9fb99af901f7",
+      "d5d15ed06f09f794528e62d129bb87e32dfef12adc7e6be3a2b8829e665e76a8",
+      "2fa5f2d961d8b3cf0e6a8342f28af285678ff92e32fb0260aa7a93b585c1a7d1"
     ]
   }
 }
