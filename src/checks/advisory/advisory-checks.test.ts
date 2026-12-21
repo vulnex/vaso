@@ -52,10 +52,9 @@ describe('ADV-001: Known Framework Vulnerability', () => {
   });
 
   it('passes for fixed version', async () => {
-    // 2026.8.1 is the fixed version of the newest bundled OpenClaw advisories
-    // (CVE-2026-100552, GHSA-ghpx-6xwq-2w4w, GHSA-5mrc-77hj-xjxv) and clears
-    // every earlier calver range.
-    const ctx = makeContext({ agent: 'openclaw', version: '2026.8.1' });
+    // 2026.11.4 is the fixed version of the newest bundled OpenClaw advisory
+    // (CVE-2026-145077) and clears every earlier calver range.
+    const ctx = makeContext({ agent: 'openclaw', version: '2026.11.4' });
     const result = await adv001.run(ctx);
     expect(result.passed).toBe(true);
   });
@@ -93,8 +92,8 @@ describe('ADV-001: Known Framework Vulnerability', () => {
   });
 
   it('passes for unaffected agent', async () => {
-    // NanoClaw 2026.10.0 (calver after 2.x) carries every fix so far
-    const ctx = makeContext({ agent: 'nanoclaw', version: '2026.10.0' });
+    // NanoClaw 2026.11.0 (calver after 2.x) carries every fix so far
+    const ctx = makeContext({ agent: 'nanoclaw', version: '2026.11.0' });
     const result = await adv001.run(ctx);
     expect(result.passed).toBe(true);
   });
@@ -110,9 +109,9 @@ describe('ADV-001: Known Framework Vulnerability', () => {
     const ctx = makeContext({ agent: 'cursor-cli', version: '3.0.0' });
     const result = await adv001.run(ctx);
     expect(result.evidence?.some(e => e.detail?.includes('CVE-2026-50549'))).toBe(false);
-    // 3.0.0 is still below CVE-2026-73217's 3.1.2 fix; 3.1.2 clears both.
+    // 3.0.0 is still below CVE-2026-73217's 3.1.2 fix; 3.32.25 (GHSA-9c7f-cw7v-hw39) clears every one.
     expect(result.evidence?.some(e => e.detail?.includes('CVE-2026-73217'))).toBe(true);
-    expect((await adv001.run(makeContext({ agent: 'cursor-cli', version: '3.1.2' }))).passed).toBe(true);
+    expect((await adv001.run(makeContext({ agent: 'cursor-cli', version: '3.32.25' }))).passed).toBe(true);
   });
 
   // Feed v7 advisories ship in the bundle: an offline install flags them.
@@ -385,8 +384,8 @@ describe('Advisory checks evaluate every installed CLI copy', () => {
   it('ADV-001 passes when every copy is fixed, and ignores copies of unknown version', async () => {
     const ctx = makeContext({
       agent: 'openclaw',
-      version: '2026.9.4',
-      otherInstalls: [{ path: '/usr/bin/openclaw', version: '2026.8.1' }, { path: '/opt/openclaw' }],
+      version: '2026.11.4',
+      otherInstalls: [{ path: '/usr/bin/openclaw', version: '2026.11.4' }, { path: '/opt/openclaw' }],
     });
     expect((await adv001.run(ctx)).passed).toBe(true);
   });

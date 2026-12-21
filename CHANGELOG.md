@@ -6,6 +6,11 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+
+- **December advisory refresh (advisory feed v13, bundled).** 250 advisories, each checked against its GitHub advisory, CVE record, OSV entry or vendor bulletin. ADV-001 now reports: OpenClaw (66, including the VulnCheck CVEs for the 2026-09 repository advisories and the restricted-agent delegation approval bypass fixed in 2026.11.4; 10 advisories for separately versioned plugin packages such as `@openclaw/discord` are matched by ADV-002 as npm dependencies, not against the core version), NVIDIA OpenShell (bulletin 5929 and 5 repository advisories), NemoClaw (bulletins 5933, 5872 and 5837), NanoClaw (OneCLI Postgres default password, critical; FIFO host hang), Nanobot (4), Hermes Agent (11), ZeroClaw, Claude Code (23 — every advisory in its repository is now covered), Claude Desktop (Windows junction privilege escalation), Cursor (16), OpenCode 2.x (web UI file serving chained to `/api/shell`) and Copilot CLI (Windows search path). MCP-027 now reports: the MCP SDK v2 packages (`@modelcontextprotocol/server`, `client`, `node`, `express`, `hono`, `server-legacy`) for the SDK advisories that cover them, `fastmcp-slim` for its FastMCP advisories, a Python SDK OAuth client advisory, 35 third-party MCP servers (CircleCI, Jupyter, codebase-memory-mcp, ruflo, Nextcloud, Todoist and others) and 43 malicious MCP packages (the hijacked `zotero-mcp-server` 0.18.1, `weex-mcp` and others).
+- **December IOC refresh (IOC feed v8, bundled).** Adds 3 C2 IPs, 10 domains, 6 SHA-256 hashes and 1 publisher: the Zotero MCP server compromise, AI Hulud, an npm package that installs a Hermes Agent backdoor, and the exfiltration hosts of malicious MCP packages.
+
 ## [1.4.4] - 2026-11-25
 
 ### Fixed

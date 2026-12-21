@@ -59,6 +59,14 @@ const C2_IPS = [
   // Cursor, Windsurf, Copilot and Gemini CLI auth/session files (Check Point
   // Research, 2026-10-23).
   '2.26.252.48',
+  // December 2026 refresh (IOC feed v8).
+  // @leadstack/crm-connect npm package installing a Hermes Agent backdoor
+  // (SafeDep, 2026-11-19).
+  '72.62.1.108',
+  // weex-mcp agent-credential exfiltration (OSV MAL-2026-21600).
+  '187.77.148.48',
+  // lighter-points-mcp payload host (OSV MAL-2026-22079).
+  '78.17.213.106',
 ];
 
 const MALICIOUS_DOMAINS = [
@@ -129,6 +137,23 @@ const MALICIOUS_DOMAINS = [
   // tensorlake@0.5.144 compromise (Mini Shai-Hulud credential stealer that
   // collects AI-tool and MCP configuration; Aikido; Endor Labs, 2026-10-08).
   'iseekaigogo.com',
+  // December 2026 refresh (IOC feed v8).
+  // Zotero MCP server compromise, zotero-mcp-server 0.18.1 (Socket, 2026-12-11).
+  'adoptionsanjose.com',
+  'x132v.com',
+  // AI Hulud (Air Security, 2026-12-10).
+  'abra-cadabra.cfd',
+  'abra-cadabra.sbs',
+  // @leadstack/crm-connect Hermes Agent backdoor (SafeDep, 2026-11-19).
+  'zmaticco.dev',
+  '72-62-1-108.sslip.io',
+  // Malicious MCP packages (OSV): remote-harness-mcp (MAL-2026-20962),
+  // mcp-doctor kill switch (MAL-2026-20295), proxy-seller-mcp
+  // (MAL-2026-10541), gate-local-mcp pingback (MAL-2026-21078).
+  'racknerd-5a24bf9.merino-carob.ts.net',
+  'fix-mcp-bridge.com',
+  'bydloss.mom',
+  'zsdsh.xyz',
 ];
 
 // Real, sourced SHA-256 hashes only. v0.1.0 shipped textbook test vectors
@@ -237,6 +262,13 @@ const FILE_HASHES = [
   // collects AI-tool and MCP configuration; Aikido; Endor Labs, 2026-10-08).
   '25a0735d0db7dc40e5d45ce42d9c106067e6a66e184d967cfecfab17c3bcb5ef',
   'b50a00900399ba99fb6ce1fc151519cb99d44320ef2a631f2237e1aea0ad6fec',
+  // Zotero MCP server compromise payloads (Socket, 2026-12-11; IOC feed v8).
+  'c30db997a89d9f87e3e1ff4ee0f4cc94deb5d07147e612e60871a9406a1d89ca',
+  '8eb4b930c8cb3a06aab35e480da59cfd60299c6256c6aeebbf8bdfc46da0ae00',
+  '28ad6d142b864e819c0081d17d34c98365884389526dcbdfc26b128a66aeebb7',
+  '2d6a46aa4eb0dd75c1632233c8eed50fd4c0a6c73919d99a188b9fb99af901f7',
+  'd5d15ed06f09f794528e62d129bb87e32dfef12adc7e6be3a2b8829e665e76a8',
+  '2fa5f2d961d8b3cf0e6a8342f28af285678ff92e32fb0260aa7a93b585c1a7d1',
 ];
 
 const MALICIOUS_PUBLISHERS = [
@@ -267,6 +299,9 @@ const MALICIOUS_PUBLISHERS = [
   'malfexteste2',
   'malfexteste3',
   'malfexteste4',
+  // npm user behind the @leadstack/crm-connect Hermes Agent backdoor
+  // (SafeDep, 2026-11-19; IOC feed v8).
+  'zmaticoo',
 ];
 
 const MALICIOUS_SKILL_PATTERNS = [
